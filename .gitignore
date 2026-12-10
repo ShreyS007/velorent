@@ -1,0 +1,21 @@
+# Local credential overrides
+config/database.local.php
+
+# Local database backups
+backups/*.sql
+
+# Runtime logs
+storage/logs/
+
+# Python ML artifacts / caches
+ml/dataset/*.csv
+ml/dataset/*.zip
+ml/__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

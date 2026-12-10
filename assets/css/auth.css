@@ -1,0 +1,295 @@
+/* ==========================================================================
+   VeloRent Authentication & Operations Portal Styles
+   Shared between login.php, register.php, and admin/login.php
+   ========================================================================== */
+
+.auth-section {
+    padding-block: var(--space-12) var(--space-16);
+}
+
+.auth-shell {
+    max-width: 980px;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.auth-shell--compact {
+    max-width: 920px;
+}
+
+.auth-aside {
+    background-color: var(--color-primary);
+    color: #F7F7F5;
+    padding: var(--space-10);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-8);
+}
+
+.auth-aside-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-amber);
+    margin-bottom: var(--space-3);
+}
+
+.auth-aside h1,
+.auth-aside h2 {
+    color: #FFFFFF;
+    font-size: 1.75rem;
+    line-height: 1.2;
+    margin-bottom: var(--space-3);
+}
+
+.auth-aside p {
+    color: #DDE8DF;
+    font-size: 0.95rem;
+}
+
+.auth-aside-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    font-size: 0.9rem;
+    color: #EBF2ED;
+}
+
+.auth-aside-list li {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.auth-aside-list svg {
+    color: var(--color-amber);
+    flex-shrink: 0;
+}
+
+.auth-panel {
+    padding: var(--space-10);
+}
+
+.auth-panel-header {
+    margin-bottom: var(--space-6);
+}
+
+.auth-panel-header h1 {
+    font-size: 1.65rem;
+    letter-spacing: -0.02em;
+    margin-bottom: var(--space-1);
+}
+
+.auth-panel-header p {
+    color: var(--color-text-secondary);
+    font-size: 0.9375rem;
+    margin-bottom: 0;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.password-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-input-wrap .form-control {
+    padding-right: 46px;
+}
+
+.password-toggle-btn {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 34px;
+    height: 34px;
+    border-radius: var(--radius-sm);
+    border: none;
+    background: transparent;
+    color: var(--color-text-muted);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.password-toggle-btn:hover {
+    color: var(--color-primary);
+    background-color: var(--color-primary-soft);
+}
+
+.auth-form-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    font-size: 0.875rem;
+}
+
+.auth-inline-link {
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--color-primary);
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.auth-inline-link:hover {
+    color: var(--color-primary-hover);
+}
+
+.auth-footer-links {
+    margin-top: var(--space-6);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.auth-footer-links a {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.auth-footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   Distinct Admin Portal Theme (admin/login.php)
+   ========================================================================== */
+
+.site-header--admin {
+    background-color: #1A241C;
+    border-bottom: 2px solid var(--color-amber);
+}
+
+.site-header--admin .brand-text strong {
+    color: #FFFFFF;
+}
+
+.site-header--admin .brand-text small {
+    color: #B4C3B7;
+}
+
+.admin-header-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.admin-env-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.28rem 0.65rem;
+    border-radius: var(--radius-sm);
+    background-color: rgba(232, 135, 30, 0.16);
+    border: 1px solid rgba(232, 135, 30, 0.45);
+    color: #F4B36A;
+}
+
+.theme-admin {
+    background-color: #EFEFE9;
+}
+
+.admin-auth-shell {
+    max-width: 960px;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.admin-auth-aside {
+    background-color: #19241B;
+    color: #F7F7F5;
+    padding: var(--space-10);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-6);
+    border-right: 3px solid var(--color-amber);
+}
+
+.admin-auth-aside h1 {
+    color: #FFFFFF;
+    font-size: 1.75rem;
+    line-height: 1.2;
+}
+
+.admin-auth-aside p {
+    color: #C7D0C9;
+}
+
+.admin-security-box {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+    font-size: 0.875rem;
+    color: #DDE5DF;
+}
+
+.admin-security-box strong {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    color: var(--color-amber);
+    margin-bottom: var(--space-1);
+}
+
+.site-footer--admin {
+    background-color: #1A241C;
+    color: #B4C3B7;
+    padding-block: var(--space-5);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-admin-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    font-size: 0.85rem;
+}
+
+.footer-admin-inner p {
+    margin-bottom: 0;
+}
+
+.footer-admin-links {
+    display: flex;
+    gap: var(--space-4);
+}
+
+.footer-admin-links a:hover {
+    color: var(--color-amber);
+}

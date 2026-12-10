@@ -1,0 +1,139 @@
+/* ==========================================================================
+   VeloRent Responsive Breakpoints (1440px, 1366px, 1024px, 768px, 375px)
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+    .search-form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .search-form-grid .search-submit-cell {
+        grid-column: 1 / -1;
+    }
+
+    .search-form-grid .search-submit-cell .btn {
+        width: 100%;
+    }
+
+    .filter-grid,
+    .filter-grid--expanded {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .benefits-grid,
+    .admin-kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1160px) {
+    .primary-nav--admin {
+        display: none;
+    }
+
+    .mobile-menu-toggle--admin {
+        display: inline-flex;
+    }
+}
+
+@media (max-width: 960px) {
+    .primary-nav,
+    .header-actions {
+        display: none;
+    }
+
+    .mobile-menu-toggle {
+        display: inline-flex;
+    }
+
+    .hero-grid,
+    .details-layout,
+    .prose-grid,
+    .contact-layout,
+    .auth-shell,
+    .admin-auth-shell,
+    .dashboard-grid,
+    .booking-row-grid,
+    .admin-lists-grid,
+    .admin-split-grid,
+    .admin-form-grid,
+    .analytics-filter-form,
+    .analytics-charts-grid,
+    .analytics-charts-2col,
+    .analytics-formula-grid,
+    .ml-split-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-row-actions {
+        justify-content: flex-start;
+    }
+
+    .admin-auth-aside {
+        border-right: none;
+        border-bottom: 3px solid var(--color-amber);
+    }
+
+    .booking-sidebar-card {
+        position: static;
+    }
+
+    .categories-grid,
+    .vehicles-grid,
+    .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 680px) {
+    .container {
+        padding-inline: var(--space-4);
+    }
+
+    .section {
+        padding-block: var(--space-10);
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-3);
+        margin-bottom: var(--space-6);
+    }
+
+    .search-form-grid,
+    .filter-grid,
+    .filter-grid--expanded,
+    .availability-dates-grid,
+    .invoice-parties-grid,
+    .categories-grid,
+    .vehicles-grid,
+    .steps-grid,
+    .benefits-grid,
+    .admin-kpi-grid,
+    .specs-table-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-aside,
+    .auth-panel,
+    .admin-auth-aside {
+        padding: var(--space-6);
+    }
+
+    .admin-header-actions .admin-env-tag {
+        display: none;
+    }
+
+    .vr-toast {
+        left: var(--space-4);
+        right: var(--space-4);
+        bottom: var(--space-4);
+        max-width: none;
+    }
+}

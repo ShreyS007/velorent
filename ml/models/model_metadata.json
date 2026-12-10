@@ -1,0 +1,251 @@
+{
+  "generated_at_utc": "2026-12-10T06:25:26Z",
+  "random_seed": 42,
+  "dataset": {
+    "source_file": "ml/dataset/hour.csv",
+    "rows_raw": 17379,
+    "columns_raw": [
+      "instant",
+      "dteday",
+      "season",
+      "yr",
+      "mnth",
+      "hr",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "casual",
+      "registered",
+      "cnt"
+    ],
+    "missing_values_total": 0,
+    "duplicate_rows": 0,
+    "duplicate_dteday_hr": 0,
+    "date_min": "2011-01-01",
+    "date_max": "2012-12-31",
+    "cnt_min": 1,
+    "cnt_max": 977,
+    "cnt_mean": 189.46,
+    "cnt_median": 142.0,
+    "citation": "Fanaee-T, Hadi, and Joao Gama (2013). Bike Sharing Dataset. UCI Machine Learning Repository (https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset).",
+    "target_column": "cnt",
+    "excluded_leakage_columns": [
+      "casual",
+      "registered"
+    ],
+    "excluded_identifier_columns": [
+      "instant",
+      "dteday (dropped after calendar feature extraction)"
+    ]
+  },
+  "chronological_split": {
+    "train_period": "2011-01-01 to 2012-05-31",
+    "train_rows_all": 12283,
+    "train_rows_after_lag_warmup": 12115,
+    "validation_period": "2012-06-01 to 2012-08-31",
+    "validation_rows": 2208,
+    "test_period": "2012-09-01 to 2012-12-31",
+    "test_rows": 2888
+  },
+  "features": {
+    "lag_1h_model_features": [
+      "hr",
+      "hr_sin",
+      "hr_cos",
+      "mnth",
+      "mnth_sin",
+      "mnth_cos",
+      "weekday",
+      "workingday",
+      "holiday",
+      "season",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "cnt_lag_1h",
+      "cnt_lag_2h",
+      "cnt_lag_24h",
+      "cnt_lag_168h",
+      "cnt_roll_mean_24h"
+    ],
+    "lag_horizon_note": "Lag features (cnt_lag_1h, cnt_lag_2h, cnt_lag_24h, cnt_lag_168h, cnt_roll_mean_24h) use shifted past observations only (shift >= 1) and support strictly a 1-hour-ahead (t+1h) forecast horizon.",
+    "scenario_model_features": [
+      "hr",
+      "hr_sin",
+      "hr_cos",
+      "mnth",
+      "mnth_sin",
+      "mnth_cos",
+      "weekday",
+      "workingday",
+      "holiday",
+      "season",
+      "weathersit",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed"
+    ],
+    "scenario_horizon_note": "Calendar + weather features without short-term cnt lags support offline scenario lookups by season, day type, hour, and weather condition.",
+    "weather_disclosure": "Test-split weather variables (weathersit, temp, atemp, hum, windspeed) are historical observed values rather than imperfect weather forecasts, so live prospective forecast errors may be higher."
+  },
+  "baseline": {
+    "name": "Baseline (Train Mean by Hour x Weekday)",
+    "val": {
+      "mae": 125.021,
+      "rmse": 165.289,
+      "r2": 0.443
+    },
+    "test": {
+      "mae": 105.922,
+      "rmse": 152.941,
+      "r2": 0.5063
+    }
+  },
+  "lag_1h_models": [
+    {
+      "name": "Ridge Regression (1h-Ahead + Lags)",
+      "horizon": "1-hour ahead (requires cnt_lag_1h..168h from past hours)",
+      "val": {
+        "mae": 54.373,
+        "rmse": 79.345,
+        "r2": 0.8717
+      },
+      "test": {
+        "mae": 55.744,
+        "rmse": 83.617,
+        "r2": 0.8524
+      },
+      "beats_baseline_on_test": true
+    },
+    {
+      "name": "Decision Tree (1h-Ahead + Lags)",
+      "horizon": "1-hour ahead (requires cnt_lag_1h..168h from past hours)",
+      "val": {
+        "mae": 51.607,
+        "rmse": 83.523,
+        "r2": 0.8578
+      },
+      "test": {
+        "mae": 45.995,
+        "rmse": 80.331,
+        "r2": 0.8638
+      },
+      "beats_baseline_on_test": true
+    },
+    {
+      "name": "Random Forest (1h-Ahead + Lags)",
+      "horizon": "1-hour ahead (requires cnt_lag_1h..168h from past hours)",
+      "val": {
+        "mae": 36.191,
+        "rmse": 56.714,
+        "r2": 0.9344
+      },
+      "test": {
+        "mae": 37.227,
+        "rmse": 63.424,
+        "r2": 0.9151
+      },
+      "beats_baseline_on_test": true
+    },
+    {
+      "name": "HistGradientBoosting (1h-Ahead + Lags)",
+      "horizon": "1-hour ahead (requires cnt_lag_1h..168h from past hours)",
+      "val": {
+        "mae": 32.967,
+        "rmse": 50.237,
+        "r2": 0.9485
+      },
+      "test": {
+        "mae": 34.596,
+        "rmse": 56.2,
+        "r2": 0.9333
+      },
+      "beats_baseline_on_test": true
+    }
+  ],
+  "scenario_models": [
+    {
+      "name": "Ridge Regression (Calendar + Weather)",
+      "horizon": "Planned date/hour/weather scenario (no past cnt lags required)",
+      "val": {
+        "mae": 129.235,
+        "rmse": 188.937,
+        "r2": 0.2722
+      },
+      "test": {
+        "mae": 115.787,
+        "rmse": 188.908,
+        "r2": 0.2468
+      },
+      "beats_baseline_on_test": false
+    },
+    {
+      "name": "Decision Tree (Calendar + Weather)",
+      "horizon": "Planned date/hour/weather scenario (no past cnt lags required)",
+      "val": {
+        "mae": 95.221,
+        "rmse": 131.096,
+        "r2": 0.6496
+      },
+      "test": {
+        "mae": 96.463,
+        "rmse": 139.864,
+        "r2": 0.5871
+      },
+      "beats_baseline_on_test": true
+    },
+    {
+      "name": "Random Forest (Calendar + Weather)",
+      "horizon": "Planned date/hour/weather scenario (no past cnt lags required)",
+      "val": {
+        "mae": 93.758,
+        "rmse": 126.194,
+        "r2": 0.6753
+      },
+      "test": {
+        "mae": 91.747,
+        "rmse": 131.343,
+        "r2": 0.6359
+      },
+      "beats_baseline_on_test": true
+    },
+    {
+      "name": "HistGradientBoosting (Calendar + Weather)",
+      "horizon": "Planned date/hour/weather scenario (no past cnt lags required)",
+      "val": {
+        "mae": 94.894,
+        "rmse": 126.635,
+        "r2": 0.6731
+      },
+      "test": {
+        "mae": 89.266,
+        "rmse": 127.631,
+        "r2": 0.6562
+      },
+      "beats_baseline_on_test": true
+    }
+  ],
+  "selected_models": {
+    "lag_1h_best": "HistGradientBoosting (1h-Ahead + Lags)",
+    "lag_1h_test_metrics": {
+      "mae": 34.596,
+      "rmse": 56.2,
+      "r2": 0.9333
+    },
+    "scenario_best": "Random Forest (Calendar + Weather)",
+    "scenario_test_metrics": {
+      "mae": 91.747,
+      "rmse": 131.343,
+      "r2": 0.6359
+    }
+  },
+  "advisory_disclaimer": "Advisory only. Based on 2011-2012 Washington, D.C. bike-share data. Not VeloRent demand. Not applicable to cars or scooters."
+}

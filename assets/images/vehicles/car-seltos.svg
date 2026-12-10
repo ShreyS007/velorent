@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Kia Seltos GTX+ Diesel">
+  <rect width="640" height="400" fill="#F2F4F1"/>
+  <line x1="40" y1="238" x2="600" y2="238" stroke="#D2DBD4" stroke-width="2"/>
+  <g transform="translate(105,64)"><path d="M25 112 L58 60 C72 40 94 32 124 32 L268 32 C300 32 326 46 348 72 L388 82 C406 86 416 100 416 118 L416 138 L25 138 Z" fill="#1E4D2B"/><path d="M92 48 L192 48 L192 90 L66 90 Z" fill="#F7F7F5"/><path d="M206 48 L280 48 C298 48 312 58 324 74 L336 90 L206 90 Z" fill="#F7F7F5"/><rect x="380" y="96" width="26" height="11" rx="3" fill="#E8871E"/><circle cx="105" cy="140" r="26" fill="#222222"/><circle cx="105" cy="140" r="12" fill="#E7ECE8"/><circle cx="336" cy="140" r="26" fill="#222222"/><circle cx="336" cy="140" r="12" fill="#E7ECE8"/></g>
+  <rect x="32" y="268" width="576" height="96" rx="10" fill="#FFFFFF" stroke="#E2E2DC"/>
+  <text x="52" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">Kia Seltos GTX+ Diesel</text>
+  <text x="52" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4E4E48">Kia · Diesel · Automatic</text>
+  <text x="588" y="334" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#1E4D2B">PLACEHOLDER ASSET</text>
+</svg>

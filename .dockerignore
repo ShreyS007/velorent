@@ -1,0 +1,7 @@
+.git
+ml/dataset/*.zip
+ml/dataset/*.csv
+storage/logs/*.log
+backups/
+PHASE*_REPORT.md
+config/database.local.php

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="VeloRent Fleet Showcase">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F7F5"/>
+      <stop offset="100%" stop-color="#E7ECE8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="16" fill="url(#bgGrad)"/>
+  <circle cx="650" cy="110" r="150" fill="#DFECE3"/>
+  <circle cx="140" cy="430" r="120" fill="#F5E7D6"/>
+  <!-- Architectural Grid Lines -->
+  <line x1="60" y1="390" x2="740" y2="390" stroke="#1E4D2B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="60" y1="402" x2="740" y2="402" stroke="#E8871E" stroke-width="2" stroke-dasharray="14 10"/>
+  <!-- Stylized Modern SUV Silhouette -->
+  <g transform="translate(110, 210)">
+    <path d="M40 120 L75 62 C88 42 110 34 140 34 L310 34 C345 34 374 48 398 76 L450 86 C474 90 488 106 488 128 L488 156 C488 164 480 170 470 170 L432 170 A42 42 0 0 1 350 170 L165 170 A42 42 0 0 1 83 170 L40 170 C28 170 20 162 20 150 L20 132 C20 125 28 120 40 120 Z" fill="#1E4D2B"/>
+    <path d="M112 52 L222 52 L222 102 L84 102 Z" fill="#F7F7F5"/>
+    <path d="M238 52 L320 52 C340 52 358 62 372 82 L386 102 L238 102 Z" fill="#F7F7F5"/>
+    <rect x="448" y="106" width="32" height="14" rx="4" fill="#E8871E"/>
+    <circle cx="124" cy="170" r="34" fill="#222222"/>
+    <circle cx="124" cy="170" r="16" fill="#E7ECE8"/>
+    <circle cx="391" cy="170" r="34" fill="#222222"/>
+    <circle cx="391" cy="170" r="16" fill="#E7ECE8"/>
+  </g>
+  <!-- Stylized Motorcycle / Scooter Silhouette Accent -->
+  <g transform="translate(525, 275)">
+    <circle cx="38" cy="86" r="28" fill="none" stroke="#222222" stroke-width="10"/>
+    <circle cx="166" cy="86" r="28" fill="none" stroke="#222222" stroke-width="10"/>
+    <path d="M38 86 L82 40 L132 40 L152 72 L95 86 Z" fill="#E8871E"/>
+    <path d="M132 40 L146 16 L172 16" fill="none" stroke="#1E4D2B" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- Editorial Labels -->
+  <rect x="60" y="54" width="228" height="36" rx="6" fill="#1E4D2B"/>
+  <text x="174" y="77" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1">VELORENT FLEET PREVIEW</text>
+  <text x="60" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222222">Cars · Bikes · Scooters</text>
+  <text x="60" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4E4E48">Editorial placeholder visual — replace with studio photography in assets/images/</text>
+</svg>

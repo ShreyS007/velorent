@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Ather 450X Pro Pack 3.7kWh">
+  <rect width="640" height="400" fill="#F2F4F1"/>
+  <line x1="40" y1="238" x2="600" y2="238" stroke="#D2DBD4" stroke-width="2"/>
+  <g transform="translate(185,68)"><circle cx="58" cy="134" r="26" fill="none" stroke="#222222" stroke-width="9"/><circle cx="198" cy="134" r="26" fill="none" stroke="#222222" stroke-width="9"/><path d="M48 128 L88 128 L104 96 L158 96 L170 128 L202 128 L186 72 L158 72 L142 110 L88 110 Z" fill="#1E4D2B"/><path d="M168 72 L180 42 L204 42" fill="none" stroke="#E8871E" stroke-width="7" stroke-linecap="round"/></g>
+  <rect x="32" y="268" width="576" height="96" rx="10" fill="#FFFFFF" stroke="#E2E2DC"/>
+  <text x="52" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222222">Ather 450X Pro Pack 3.7kWh</text>
+  <text x="52" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4E4E48">Ather · Electric · Single-Speed</text>
+  <text x="588" y="334" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#1E4D2B">PLACEHOLDER ASSET</text>
+</svg>

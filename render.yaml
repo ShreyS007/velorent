@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: velorent
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: VELORENT_DB_HOST
+        value: aws-0-ap-south-1.pooler.supabase.com
+      - key: VELORENT_DB_PORT
+        value: "5432"
+      - key: VELORENT_DB_NAME
+        value: postgres
+      - key: VELORENT_DB_USER
+        value: postgres.qwesbgfnpahqhoutpmbr
+      - key: VELORENT_DB_SCHEMA
+        value: velorent
+      - key: VELORENT_DB_SSLMODE
+        value: require
+      - key: VELORENT_DB_PASS
+        sync: false

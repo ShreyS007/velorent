@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Urban &amp; Electric Scooters">
+  <rect width="640" height="360" fill="#F0F3F0"/>
+  <rect x="0" y="304" width="640" height="56" fill="#1E4D2B"/>
+  <line x1="32" y1="274" x2="608" y2="274" stroke="#C4D8C9" stroke-width="2"/>
+  <g transform="translate(190,96)"><circle cx="62" cy="144" r="28" fill="none" stroke="#222222" stroke-width="10"/><circle cx="206" cy="144" r="28" fill="none" stroke="#222222" stroke-width="10"/><path d="M52 138 L92 138 L108 104 L164 104 L178 138 L210 138 L194 78 L164 78 L148 118 L92 118 Z" fill="#1E4D2B"/><path d="M174 78 L188 46 L212 46" fill="none" stroke="#E8871E" stroke-width="8" stroke-linecap="round"/></g>
+  <text x="32" y="337" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Urban &amp; Electric Scooters</text>
+  <text x="608" y="337" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#F4B36A">CVT · Electric · Agile</text>
+</svg>

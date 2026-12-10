@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Motorcycles &amp; Touring Bikes">
+  <rect width="640" height="360" fill="#F0F3F0"/>
+  <rect x="0" y="304" width="640" height="56" fill="#1E4D2B"/>
+  <line x1="32" y1="274" x2="608" y2="274" stroke="#C4D8C9" stroke-width="2"/>
+  <g transform="translate(175,92)"><circle cx="66" cy="146" r="34" fill="none" stroke="#222222" stroke-width="11"/><circle cx="228" cy="146" r="34" fill="none" stroke="#222222" stroke-width="11"/><path d="M66 146 L116 90 L182 90 L212 126 L138 146 Z" fill="#1E4D2B"/><path d="M114 90 L166 72 L192 90 Z" fill="#E8871E"/><path d="M182 90 L202 52 L232 52" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round"/></g>
+  <text x="32" y="337" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Motorcycles &amp; Touring Bikes</text>
+  <text x="608" y="337" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#F4B36A">Adventure · Street · EV</text>
+</svg>
